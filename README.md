@@ -14,4 +14,3 @@ The following entries summarize my requests and the assistance ChatGPT provided.
 | [Lab 7](Lab7/) | Complete the feedback and campus news exercises and prepare the written answers. | Generated code for the rating screen and news WebView, drafted the English answers, and uploaded the files to GitHub. |
 | [Study Planner, Part 4](SemesterApp/) | Build a task list with progress, task details, and sharing. | Generated the Compose implementation and uploaded the project to GitHub. |
 | [Lecture 10](Lecture10-StudyPlanner/) | Save tasks and completion status between sessions. | Generated the Today screen and Room database code and uploaded the project to GitHub. |
-| Repository submission | Check the repository link and invitation status, then document AI use. | Identified the submission URL, explained the pending invitation, and wrote this log. |
